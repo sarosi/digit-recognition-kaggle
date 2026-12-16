@@ -1,1 +1,1 @@
-# digit-recognition-mnist
+# digit-recognition-kaggle
